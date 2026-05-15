@@ -1,0 +1,133 @@
+{
+    "summary": {
+        "total_revenue": 538100.0,
+        "average_sales": 33631.25,
+        "top_product": "T-Shirt"
+    },
+    "monthly_sales": {
+        "labels": [
+            "2026-01",
+            "2026-02",
+            "2026-03",
+            "2026-04",
+            "2026-05",
+            "2026-06",
+            "2026-07"
+        ],
+        "data": [
+            167500.0,
+            40000.0,
+            58000.0,
+            43600.0,
+            15000.0,
+            60000.0,
+            154000.0
+        ]
+    },
+    "top_products": {
+        "labels": [
+            "T-Shirt",
+            "Headphones",
+            "Shoes",
+            "Laptop",
+            "Mobile",
+            "Jeans",
+            "Smartwatch",
+            "Tablet",
+            "Watch"
+        ],
+        "data": [
+            18,
+            9,
+            7,
+            6,
+            5,
+            3,
+            3,
+            3,
+            2
+        ]
+    },
+    "region_sales": {
+        "labels": [
+            "East",
+            "North",
+            "South",
+            "West"
+        ],
+        "data": [
+            31500.0,
+            83600.0,
+            345000.0,
+            78000.0
+        ]
+    },
+    "category_sales": {
+        "labels": [
+            "Accessories",
+            "Electronics",
+            "Fashion"
+        ],
+        "data": [
+            22000.0,
+            493000.0,
+            23100.0
+        ]
+    },
+    "products_list": [
+        {
+            "product_name": "Laptop",
+            "category": "Electronics",
+            "quantity": 6,
+            "total_amount": 300000.0
+        },
+        {
+            "product_name": "Mobile",
+            "category": "Electronics",
+            "quantity": 5,
+            "total_amount": 100000.0
+        },
+        {
+            "product_name": "Tablet",
+            "category": "Electronics",
+            "quantity": 3,
+            "total_amount": 75000.0
+        },
+        {
+            "product_name": "Headphones",
+            "category": "Electronics",
+            "quantity": 9,
+            "total_amount": 18000.0
+        },
+        {
+            "product_name": "Smartwatch",
+            "category": "Accessories",
+            "quantity": 3,
+            "total_amount": 12000.0
+        },
+        {
+            "product_name": "Shoes",
+            "category": "Fashion",
+            "quantity": 7,
+            "total_amount": 10500.0
+        },
+        {
+            "product_name": "Watch",
+            "category": "Accessories",
+            "quantity": 2,
+            "total_amount": 10000.0
+        },
+        {
+            "product_name": "T-Shirt",
+            "category": "Fashion",
+            "quantity": 18,
+            "total_amount": 9000.0
+        },
+        {
+            "product_name": "Jeans",
+            "category": "Fashion",
+            "quantity": 3,
+            "total_amount": 3600.0
+        }
+    ]
+}
